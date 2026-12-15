@@ -55,9 +55,9 @@ sim_df <- function(n, muX, sigmaX, alpha0, alphaX, alphaA,
 
 
 ## Set Parameters
-n <- 1000; muX = c(2,-1,1); sigmaX = diag(c(0.3, 0.3, 0.3), nrow = 3, ncol = 3)
+n <- 2500; muX = c(1,-1,1); sigmaX = diag(c(0.3, 0.3, 0.3), nrow = 3, ncol = 3)
 alpha0 = -1 ; alphaX = c(-0.5,-1,1); beta_X2 = 1; alphaA = 1 ;
-beta0 = 1; betaY = 5; betaX = c(2,3,2); betaA = 0.5; betaXY = c(3 ,3.5, 2); betaAY = 4
+beta0 = -0.8; betaY = 0.5; betaX = c(1,1,1); betaA = 0.5; betaXY = c(1 ,0.5, -0.5); betaAY = 0.1
 sigma0 <- 0.25; sigma1 <- 0.25
 
 ## Set n: 200, 500, 700, 1000, 2500, 5000
@@ -79,8 +79,8 @@ empiricalAUC_fast <- function(a, df) {
 
 
 ## True AUC's
-trueAUC1 <- 0.9496
-trueAUC0 <- 0.8613
+trueAUC1 <- 0.5066
+trueAUC0 <- 0.4859
 
 
 ####################### Correctly Specified Scenario ###########################
